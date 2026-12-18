@@ -1,3 +1,5 @@
+import sys
+
 from crosslister.cli import main
 
-main()
+sys.exit(main())

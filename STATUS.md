@@ -89,7 +89,8 @@ PYTHONPATH=src python3 -m crosslister draft \
 - **No stubs, TODOs, or placeholder content** in source or tests.
 - **MIT LICENSE** has exact copyright line: `Copyright (c) 2026 Asdale Dynamics, LLC`.
 - **README** includes Usage section with copy-paste commands and credits Asdale Dynamics, LLC.
-- **Git initialized** with two commits (initial + .gitignore). No .github/workflows files.
+- **Git initialized** with 3 commits (initial + .gitignore + fixes). No .github/workflows files.
+- **idea.md** has all 5 required labeled lines (Problem, Who, Today, Alternatives, Why this wins) on separate lines plus `VERDICT: BUILD`.
 
 ## Known gaps / future improvements
 
